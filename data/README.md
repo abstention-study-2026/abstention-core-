@@ -49,3 +49,13 @@ Researcher 2 conducted a 25-item random audit of unanswerable items (`is_impossi
   - **Plausible Trap Quality:** High. Unanswerable questions are adversarial and closely mimic answerable ones, preventing models from relying on simple lexical keyword matching.
   - **Data Quality:** Excellent. Formatting is clean, contexts are well-formed paragraphs (100–250 words), and questions are grammatically sound.
 - **Recommendation for Saturday Team Meeting:** **GO.** SQuAD 2.0 dev set meets all experimental criteria for the Week 2 pilot.
+
+## Finalized Splits (Week 3)
+
+All splits are deterministically sampled from SQuAD 2.0 `dev-v2.0.json` with **zero ID overlap** across splits:
+
+| Split | File | Total Items | Answerable | Unanswerable | Seed(s) | Purpose |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
+| Pilot | `data/splits/pilot_items.json` | 50 | 25 | 25 | 42 / 99 | Pipeline & latency check |
+| Calibration | `data/splits/calibration_items.json` | 200 | 100 | 100 | 2026 / 101 | Threshold tuning (Policy B & C) |
+| Test | `data/splits/test_items.json` | 300 | 150 | 150 | 2026 / 202 | Held-out final evaluation |
