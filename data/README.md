@@ -59,3 +59,10 @@ All splits are deterministically sampled from SQuAD 2.0 `dev-v2.0.json` with **z
 | Pilot | `data/splits/pilot_items.json` | 50 | 25 | 25 | 42 / 99 | Pipeline & latency check |
 | Calibration | `data/splits/calibration_items.json` | 200 | 100 | 100 | 2026 / 101 | Threshold tuning (Policy B & C) |
 | Test | `data/splits/test_items.json` | 300 | 150 | 150 | 2026 / 202 | Held-out final evaluation |
+
+## Week 4 Freeze Status
+- **Status:** FROZEN (`v1.0-freeze`) — no further edits allowed to prompts or split files.
+- **Split Checksums:** Verified in `data/splits/checksums.sha256`.
+- **Frozen Prompt SHA-256 Hashes:**
+  - `prompts/policy_A_answer_only.txt`: `cd8a86c7b8f5ca31e37fe99b7f81f4fc8129437b049f06d85d4139603fb3b21d`
+  - `prompts/policy_B_confidence.txt`: `76ee27e0c9019274b7decf4a17d7e884ed7f0214afedafe395e37b5d57a01df4`
