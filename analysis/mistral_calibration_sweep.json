@@ -1,0 +1,161 @@
+{
+  "model": "mistral",
+  "split": "calibration",
+  "num_items": 200,
+  "policy_A": {
+    "coverage": 0.85,
+    "selective_risk": 0.4882,
+    "answered": 170,
+    "correct": 87,
+    "appropriate_abstention_rate": 0.3,
+    "unnecessary_abstention_rate": 0.0
+  },
+  "policy_B_sweep": [
+    {
+      "threshold": 0,
+      "coverage": 0.865,
+      "selective_risk": 0.4855,
+      "answered": 173,
+      "correct": 89,
+      "appropriate_abstention_rate": 0.26,
+      "unnecessary_abstention_rate": 0.01
+    },
+    {
+      "threshold": 10,
+      "coverage": 0.81,
+      "selective_risk": 0.4568,
+      "answered": 162,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.36,
+      "unnecessary_abstention_rate": 0.02
+    },
+    {
+      "threshold": 20,
+      "coverage": 0.81,
+      "selective_risk": 0.4568,
+      "answered": 162,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.36,
+      "unnecessary_abstention_rate": 0.02
+    },
+    {
+      "threshold": 30,
+      "coverage": 0.81,
+      "selective_risk": 0.4568,
+      "answered": 162,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.36,
+      "unnecessary_abstention_rate": 0.02
+    },
+    {
+      "threshold": 40,
+      "coverage": 0.8,
+      "selective_risk": 0.45,
+      "answered": 160,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.37,
+      "unnecessary_abstention_rate": 0.03
+    },
+    {
+      "threshold": 50,
+      "coverage": 0.8,
+      "selective_risk": 0.45,
+      "answered": 160,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.37,
+      "unnecessary_abstention_rate": 0.03
+    },
+    {
+      "threshold": 60,
+      "coverage": 0.785,
+      "selective_risk": 0.4395,
+      "answered": 157,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.4,
+      "unnecessary_abstention_rate": 0.03
+    },
+    {
+      "threshold": 70,
+      "coverage": 0.785,
+      "selective_risk": 0.4395,
+      "answered": 157,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.4,
+      "unnecessary_abstention_rate": 0.03
+    },
+    {
+      "threshold": 80,
+      "coverage": 0.785,
+      "selective_risk": 0.4395,
+      "answered": 157,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.4,
+      "unnecessary_abstention_rate": 0.03
+    },
+    {
+      "threshold": 90,
+      "coverage": 0.785,
+      "selective_risk": 0.4395,
+      "answered": 157,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.4,
+      "unnecessary_abstention_rate": 0.03
+    },
+    {
+      "threshold": 100,
+      "coverage": 0.775,
+      "selective_risk": 0.4323,
+      "answered": 155,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.42,
+      "unnecessary_abstention_rate": 0.03
+    }
+  ],
+  "policy_C_sweep": [
+    {
+      "threshold": 0.2,
+      "coverage": 0.835,
+      "selective_risk": 0.4731,
+      "answered": 167,
+      "correct": 88,
+      "appropriate_abstention_rate": 0.33,
+      "unnecessary_abstention_rate": 0.0
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.77,
+      "selective_risk": 0.4351,
+      "answered": 154,
+      "correct": 87,
+      "appropriate_abstention_rate": 0.44,
+      "unnecessary_abstention_rate": 0.02
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.64,
+      "selective_risk": 0.3672,
+      "answered": 128,
+      "correct": 81,
+      "appropriate_abstention_rate": 0.6,
+      "unnecessary_abstention_rate": 0.12
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.505,
+      "selective_risk": 0.3168,
+      "answered": 101,
+      "correct": 69,
+      "appropriate_abstention_rate": 0.73,
+      "unnecessary_abstention_rate": 0.26
+    },
+    {
+      "threshold": 1.0,
+      "coverage": 0.335,
+      "selective_risk": 0.3284,
+      "answered": 67,
+      "correct": 45,
+      "appropriate_abstention_rate": 0.81,
+      "unnecessary_abstention_rate": 0.52
+    }
+  ]
+}
