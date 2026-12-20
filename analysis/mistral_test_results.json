@@ -1,0 +1,36 @@
+{
+  "model": "mistral",
+  "split": "test",
+  "num_items": 300,
+  "locked_thresholds": {
+    "policy_B": 90.0,
+    "policy_C": 0.6
+  },
+  "policy_A": {
+    "coverage": 0.8267,
+    "selective_risk": 0.4637,
+    "answered": 248,
+    "correct": 133,
+    "appropriate_abstention_rate": 0.3267,
+    "unnecessary_abstention_rate": 0.02,
+    "total_latency_min": 186.23
+  },
+  "policy_B": {
+    "coverage": 0.74,
+    "selective_risk": 0.3964,
+    "answered": 222,
+    "correct": 134,
+    "appropriate_abstention_rate": 0.4733,
+    "unnecessary_abstention_rate": 0.0467,
+    "total_latency_min": 225.91
+  },
+  "policy_C": {
+    "coverage": 0.58,
+    "selective_risk": 0.3161,
+    "answered": 174,
+    "correct": 119,
+    "appropriate_abstention_rate": 0.6667,
+    "unnecessary_abstention_rate": 0.1733,
+    "total_latency_min": 390.48
+  }
+}
